@@ -1,6 +1,12 @@
 # CloudAlgorithm
 The Algorithm of analysis and manupulation of Cloud Points
 
+## Qt 5.14.2 点云分析
+
+**[下载 shapeLaserInspector Qt 工程 ZIP](https://github.com/yys801162003/CloudAlgorithm/raw/refs/heads/main/downloads/shapeLaserInspector-Qt5.14.2-PCD.zip)**
+
+从主窗口打开「PCD 点云分析」，导入点云、重建直圆柱并逐项叠加七项测量。ZIP 内含 Windows Qt Creator 构建说明、测量定义和三个示例 PCD。
+
 ## VC2019 PNG/JPEG 烟雾识别
 
 **[下载烟雾识别完整工程 ZIP](https://github.com/yys801162003/CloudAlgorithm/raw/refs/heads/main/downloads/SmokeDetector_VS2019.zip)** · [编译与操作说明](VC2019/SmokeDetector/README.md)
