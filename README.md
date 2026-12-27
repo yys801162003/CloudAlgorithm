@@ -5,7 +5,7 @@ The Algorithm of analysis and manupulation of Cloud Points
 
 **[下载 shapeLaserInspector Qt 工程 ZIP](https://github.com/yys801162003/CloudAlgorithm/raw/refs/heads/main/downloads/shapeLaserInspector-Qt5.14.2-PCD.zip)**
 
-从主窗口打开「PCD 点云 A / B 分析」，读取待测 B，用参照优化 B 并生成 150,000 点的 A，对 A 标记表面缺陷，对 B 逐项叠加七项测量。ZIP 附有 Windows Qt Creator 构建说明及试用样例。
+从主窗口打开「PCD 点云 A / B 分析」，读取待测 B，直接优化 B 并生成 150,000 点的 A，对 A 标记表面缺陷，对 B 逐项叠加七项测量。ZIP 附有 Windows Qt Creator 构建说明及试用样例。
 
 ## VC2019 PNG/JPEG 烟雾识别
 
